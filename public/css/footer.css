@@ -1,0 +1,37 @@
+footer {
+  background: var(--card);
+  margin-top: 30px;
+  padding: 28px 14px 90px;
+  box-shadow: 0 -1px 0 var(--line);
+}
+.fgrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.fgrid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.fgrid a:hover {
+  color: var(--red);
+}
+#toast {
+  position: fixed;
+  bottom: 84px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(20, 22, 26, 0.92);
+  color: #fff;
+  padding: 11px 22px;
+  border-radius: 999px;
+  display: none;
+  z-index: 100;
+  max-width: 90vw;
+  box-shadow: var(--shh);
+  animation: toastin 0.2s ease;
+}
+.bnav {
+  display: none;
+}

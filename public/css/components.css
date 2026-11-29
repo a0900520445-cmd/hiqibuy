@@ -1,0 +1,110 @@
+.box,
+.panel {
+  background: var(--card);
+  border-radius: var(--r);
+  box-shadow: var(--sh);
+  padding: 18px;
+  margin-top: 14px;
+}
+.price {
+  color: var(--red);
+  font-weight: 700;
+}
+.mut {
+  color: var(--mut);
+  font-size: 13px;
+}
+button {
+  font: inherit;
+  background: var(--red);
+  color: #fff;
+  border: 1px solid var(--red);
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    transform 0.1s,
+    box-shadow 0.15s;
+}
+button:hover {
+  background: var(--red2);
+}
+button:active {
+  transform: scale(0.97);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+button[style*='#888'] {
+  background: var(--card) !important;
+  color: var(--fg) !important;
+  border: 1px solid var(--line) !important;
+}
+button[style*='#888']:hover {
+  border-color: var(--red) !important;
+  color: var(--red) !important;
+}
+.btn-o {
+  background: var(--card);
+  color: var(--red);
+}
+.btn-o:hover {
+  background: var(--tint);
+}
+.big {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin-top: 12px;
+  font-weight: 600;
+}
+.lnk {
+  background: none;
+  border: 0;
+  color: var(--red);
+  padding: 4px 0;
+}
+.lnk:hover {
+  background: none;
+  color: var(--red2);
+  text-decoration: underline;
+}
+input,
+select,
+textarea {
+  font: inherit;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--fg);
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 100%;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 0;
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px rgba(224, 36, 46, 0.14);
+}
+.box input,
+.box select {
+  margin: 3px 6px 3px 0;
+}
+.box input[type='checkbox'] {
+  margin: 0 4px 0 0;
+}
+.empty {
+  text-align: center;
+  padding: 44px 16px;
+  color: var(--mut);
+}
+.empty img {
+  width: 150px;
+  margin-bottom: 6px;
+}
