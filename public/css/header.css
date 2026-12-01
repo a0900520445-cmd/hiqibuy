@@ -1,0 +1,132 @@
+header {
+  background: var(--red);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+.topbar {
+  font-size: 12px;
+  opacity: 0.95;
+}
+.topbar .wrap {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 6px;
+}
+.topbar a,
+.topbar span {
+  margin-left: 16px;
+}
+.topbar .wrap > div:first-child a:first-child {
+  margin-left: 0;
+}
+.topbar a:hover {
+  text-decoration: underline;
+}
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-top: 8px;
+  padding-bottom: 12px;
+}
+.logo {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+.search {
+  flex: 1;
+  display: flex;
+  background: #fff;
+  padding: 4px;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 2px transparent;
+  transition: box-shadow 0.15s;
+}
+.search:focus-within {
+  box-shadow: inset 0 0 0 2px #ffcf5c;
+}
+.search input {
+  flex: 1;
+  border: 0;
+  outline: 0 !important;
+  padding: 8px 16px;
+  color: #222;
+  background: transparent;
+  min-width: 0;
+  box-shadow: none !important;
+}
+.search button {
+  border-radius: 999px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  background: var(--red);
+}
+.cartbtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  transition: background 0.15s;
+}
+.cartbtn:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+.cartbtn i {
+  font-style: normal;
+  background: #fff;
+  color: var(--red);
+  border-radius: 10px;
+  font-size: 12px;
+  padding: 0 7px;
+  min-width: 20px;
+  text-align: center;
+}
+.cartbtn i.bump {
+  animation: bump 0.3s;
+}
+.catnav .wrap {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-top: 12px;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+.catnav a {
+  background: var(--card);
+  padding: 6px 16px;
+  border-radius: 999px;
+  box-shadow: var(--sh);
+  transition: all 0.15s;
+}
+.catnav a:hover {
+  color: var(--red);
+}
+.catnav a.on {
+  background: var(--red);
+  color: #fff;
+}
+
+.search {
+  box-shadow:
+    0 2px 10px rgba(0, 0, 0, 0.12),
+    inset 0 0 0 2px transparent;
+}
+.search:focus-within {
+  box-shadow:
+    0 2px 10px rgba(0, 0, 0, 0.12),
+    inset 0 0 0 2px #ffcf5c;
+}
+.logo {
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.18);
+}
